@@ -1,3 +1,4 @@
+# embedding_service.py
 """Embedding service using Ollama."""
 import logging
 from typing import List, Optional

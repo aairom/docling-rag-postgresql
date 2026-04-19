@@ -1,3 +1,4 @@
+# rag_service.py
 """RAG service for retrieval and generation."""
 import logging
 from typing import List, Dict, Any, Optional

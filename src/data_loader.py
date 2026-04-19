@@ -1,3 +1,4 @@
+# data_loader.py
 """Data loader for processing and loading candidate resumes."""
 import logging
 from pathlib import Path
