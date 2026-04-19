@@ -1,0 +1,64 @@
+# Environment variables
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+myvenv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Folders starting with underscore
+_*/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.pdf
+!input/*.pdf
+
+# Output files (keep folder structure but ignore contents)
+output/*
+
+# PostgreSQL data
+postgres_data/
+
+# Database files
+*.db
+milvus_demo.db
+!output/.gitkeep
+
+push-git.sh
